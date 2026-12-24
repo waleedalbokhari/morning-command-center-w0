@@ -28,9 +28,12 @@ export default function Page() {
           <span className="wordmark-mark" aria-hidden="true">M</span>
           <span>Waleed Albokhari<span className="wordmark-dot">.</span></span>
         </a>
-        <a className="header-link" href="https://app.joinhandshake.com/ai-showcase/projects/4002430" target="_blank" rel="noreferrer">
-          View project <span aria-hidden="true">↗</span>
-        </a>
+        <nav className="header-nav" aria-label="Main navigation">
+          <a className="header-link header-prompt-link" href="#prompt">Example prompt</a>
+          <a className="header-link" href="https://app.joinhandshake.com/ai-showcase/projects/4002430" target="_blank" rel="noreferrer">
+            View project <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
       </header>
 
       <section className="hero" id="top" aria-labelledby="hero-title">
@@ -123,7 +126,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="prompt-section" aria-labelledby="prompt-title">
+      <section className="prompt-section" id="prompt" aria-labelledby="prompt-title">
         <div className="prompt-heading"><p className="eyebrow">A starting point</p><h2 id="prompt-title">The instruction<br />behind the ritual.</h2></div>
         <CopyPrompt prompt={prompt} />
       </section>

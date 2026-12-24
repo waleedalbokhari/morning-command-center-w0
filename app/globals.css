@@ -34,6 +34,7 @@ button { font: inherit; }
 .wordmark { align-items: center; display: inline-flex; font-size: 13px; font-weight: 700; gap: 11px; letter-spacing: .01em; text-decoration: none; }
 .wordmark-mark { align-items: center; background: var(--forest); color: var(--ivory); display: inline-flex; font-family: Georgia, serif; font-size: 16px; height: 30px; justify-content: center; width: 30px; }
 .wordmark-dot, .title-period { color: var(--forest); }
+.header-nav { align-items: center; display: flex; gap: 27px; }
 .header-link, .text-link { font-size: 13px; font-weight: 700; text-decoration: none; }
 .header-link span, .text-link span { margin-left: 8px; }
 .header-link:hover, .text-link:hover, .footer-project-link:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -138,15 +139,25 @@ h1, h2, h3, p { margin-top: 0; }
   .prompt-section { gap: 35px; grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
-  .site-header { padding: 17px 20px; }
-  .header-link { font-size: 11px; }
-  .hero { gap: 50px; padding: 55px 22px 68px; }
-  .hero h1 { font-size: clamp(49px, 13vw, 70px); }
+  .site-header { gap: 12px; padding: 15px 20px; }
+  .wordmark { font-size: 12px; gap: 8px; }
+  .wordmark-mark { height: 28px; width: 28px; }
+  .header-nav { gap: 14px; }
+  .header-link { font-size: 10px; white-space: nowrap; }
+  .hero { gap: 38px; padding: 43px 22px 58px; }
+  .eyebrow { font-size: 9px; letter-spacing: .12em; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(40px, 11vw, 52px); line-height: 1.02; margin-bottom: 20px; }
   .hero-description { font-size: 14px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
   .hero-byline { margin-top: 32px; }
-  .report-card { padding: 22px 19px; }
-  .report-topline { font-size: 8px; }
+  .report-card { padding: 21px 19px; }
+  .report-topline { font-size: 8px; letter-spacing: .1em; }
+  .report-heading h2 { font-size: 29px; }
+  .report-section { padding: 16px 0 14px; }
+  .report-label h3 { font-size: 17px; }
+  .report-section > p { font-size: 13px; line-height: 1.6; }
+  .report-footer { font-size: 10px; }
+  .report-caption { font-size: 11px; line-height: 1.55; }
   .intro-band { padding: 40px 24px; }
   .content-section, .workflow-section, .next-section { padding: 65px 24px 72px; }
   .section-content { gap: 23px; grid-template-columns: 1fr; margin-top: 43px; }
@@ -165,6 +176,14 @@ h1, h2, h3, p { margin-top: 0; }
   .prompt-section { padding: 52px 24px; }
   .prompt-box { padding: 19px; }
   .site-footer { align-items: flex-start; flex-direction: column; gap: 13px; padding: 20px 24px; }
+}
+@media (max-width: 360px) {
+  .site-header { padding-left: 12px; padding-right: 12px; }
+  .wordmark { font-size: 10px; }
+  .header-nav { gap: 8px; }
+  .header-link { font-size: 9px; }
+  .hero { padding-left: 18px; padding-right: 18px; }
+  .hero h1 { font-size: 40px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
