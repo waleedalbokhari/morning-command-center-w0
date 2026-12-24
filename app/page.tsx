@@ -128,7 +128,10 @@ export default function Page() {
 
       <section className="prompt-section" id="prompt" aria-labelledby="prompt-title">
         <div className="prompt-heading"><p className="eyebrow">A starting point</p><h2 id="prompt-title">The instruction<br />behind the ritual.</h2></div>
-        <CopyPrompt prompt={prompt} />
+        <div className="prompt-content">
+          <CopyPrompt prompt={prompt} />
+          <p className="prompt-note">Adapt the sections to fit your own routine; keep what helps and leave out what doesn&apos;t.</p>
+        </div>
       </section>
 
       <footer className="site-footer">
